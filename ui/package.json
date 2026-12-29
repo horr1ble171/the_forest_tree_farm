@@ -1,0 +1,20 @@
+{
+  "name": "forest-farm-ui",
+  "version": "1.0.1",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/oswald": "6.0.1",
+    "@fontsource-variable/roboto-condensed": "6.0.1",
+    "framer-motion": "15.0.3",
+    "lucide-react": "1.96.0",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "private": "true"
+}

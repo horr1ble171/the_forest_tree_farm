@@ -1,4 +1,66 @@
-# This repository publishes the user guide. Portable builds go to Releases.
-/*
-!/.gitignore
-!/README.md
+# Portable builds and release assets
+/build/
+/backups/
+/ForestFarm-Portable/
+/ForestFarm-Portable-*/
+*.exe
+*.dll
+*.zip
+*.7z
+*.whl
+*.cab
+*.partial
+
+# Local game state, application preferences and diagnostics
+/data/
+/selection_mode.txt
+/chop_log.txt
+logs/
+*.log
+*.log.*
+*.jsonl
+*.dmp
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Web UI and desktop build output
+node_modules/
+/ui/dist/
+bin/
+obj/
+*.user
+*.suo
+
+# Local environment, credentials and editor files
+.env
+.env.*
+!.env.example
+*.pfx
+*.key
+*.pem
+.vs/
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Local diagnostics, experiments and launch helpers
+test_*.py
+*_test.py
+tests/
+*.bat
+*.cmd
+/chop_logger.py
+/chop_regression_fixture.json
+/PLAN.md
+/desktop/START.txt
