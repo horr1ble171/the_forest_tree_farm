@@ -1,0 +1,4 @@
+# This repository publishes the user guide. Portable builds go to Releases.
+/*
+!/.gitignore
+!/README.md
